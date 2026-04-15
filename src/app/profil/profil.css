@@ -1,0 +1,17 @@
+.carte-profil {
+  border: 2px solid #4CAF50;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+  background-color: #f9f9f9;
+  max-width: 300px;
+}
+
+.carte-profil h2 {
+  color: #4CAF50;
+  margin-top: 0;
+}
+
+.carte-profil p {
+  margin: 10px 0;
+}

@@ -1,12 +1,16 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import { ProfilComponent } from './profil/profil';  // 1. Import
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
+  imports: [ProfilComponent],  // 2. Ajout dans imports
   templateUrl: './app.html',
-  styleUrl: './app.css'
+  styleUrls: ['./app.css']
 })
 export class App {
-  protected readonly title = signal('miniProjet');
+  // Propriétés exercice 1
+  prenom: string = 'Youssef';
+  noteMax: number = 20;
+  estEtudiant: boolean = true;
 }
